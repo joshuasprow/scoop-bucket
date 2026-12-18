@@ -1,19 +1,19 @@
 {
-    "version": "0.10.2",
+    "version": "0.10.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/joshuasprow/nitrovin/releases/download/v0.10.2/nitrovin_0.10.2_windows_amd64.zip",
+            "url": "https://github.com/joshuasprow/nitrovin/releases/download/v0.10.3/nitrovin_0.10.3_windows_amd64.zip",
             "bin": [
                 "nitrovin.exe"
             ],
-            "hash": "2a62e301ff408356a5f2b2c946f58e634da2f6e263d5b7102f83be12ca321381"
+            "hash": "39a8a9a2cca51b80358ef3df5aa62c8c8a92d263442acbd5f4bf3cdb94463e04"
         },
         "arm64": {
-            "url": "https://github.com/joshuasprow/nitrovin/releases/download/v0.10.2/nitrovin_0.10.2_windows_arm64.zip",
+            "url": "https://github.com/joshuasprow/nitrovin/releases/download/v0.10.3/nitrovin_0.10.3_windows_arm64.zip",
             "bin": [
                 "nitrovin.exe"
             ],
-            "hash": "4b3c675b428caabc9adb36f73e264a6da93f83209a57b56f861698af906fec76"
+            "hash": "f515e8795b2b5fbbdcbf670986f83a5c13268cf414d93d727802361a06ca6d45"
         }
     },
     "homepage": "https://github.com/joshuasprow/nitrovin",
